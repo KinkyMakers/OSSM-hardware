@@ -1,3 +1,4 @@
+# PitClamp Mini Reinforced 3030 Hinges
 ![](Images/Assembled%20Stainless.jpg)
 
 
@@ -53,7 +54,7 @@ PitClamp Mini Lower v1.1 Reinforced Sidemount + Ring
 77x16mm plate notes: These parts don't quite seem to be universally standard. Holes must be 5mm to support the 5mm hardware. Outer hole spacing needs to fall between 59mm and 61mm.
 
 Print+Part kits: 
-https://www.etsy.com/listing/1885144462/pitclamp-mini-reinforced-3030-hinge
+https://armpitmfg.etsy.com/listing/1885144462
 
 ![](Images/Overview.jpg)
 ![](Images/Print%20Bed.jpg)

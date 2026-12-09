@@ -1,7 +1,8 @@
+# Stand
+
 ### Default base: [3030 Extrusion - Single Pivot Arm](#ossm---3030-extrusion-mount)
 
 # OSSM - 3030 Extrusion Mount
-<!-- ### [Bill Of Materials](3030%20Extrusion%20Base/BOM.md)   -->
 
 ### [Assembly Guide Videos](https://www.youtube.com/playlist?list=PLzSK7OAu3KNS-aOQfpv3f_BJH9GNdLJ7Q)
 
@@ -23,8 +24,6 @@
     (Qty 4) Extrusion Foot
     (Qty 6) Extrusion Cap
 
-<!-- ### [Additional Documentation](3030%20Extrusion%20Base/README.md)  -->
-
 ### Bill Of Materials
     (Qty 12) M6x12 Socket Cap Head Bolt
     (Qty  6) M6x25 Socket Cap Head Bolt
@@ -40,7 +39,7 @@
     (Recommended) Sandbag
 
 ## Legacy README  
-The above BOM is accurate for a new Stand-only assembly. Actuator and PCB Mounting BOM can be found in [Mounting](/Printed%20Parts/Mounting/)
+The above BOM is accurate for a new Stand-only assembly. Actuator and PCB Mounting BOM can be found in [Mounting](../Mounting/)
 
 Legacy README retained for Stand assembly reference
 

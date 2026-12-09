@@ -1,3 +1,4 @@
+# PitClamp Mini Reinforced Standard
 ![](Images/Assembled.jpg)
 
 ### Printing
@@ -37,7 +38,7 @@ PitClamp Mini Lower v1.1 Reinforced
 77x16mm plate notes: These parts don't quite seem to be universally standard. Holes must be 5mm to support the 5mm hardware. Outer hole spacing needs to fall between 59mm and 61mm.
 
 Print+Part kits: 
-https://www.etsy.com/listing/1899330105/pitclamp-mini-reinforced-standard-base
+https://armpitmfg.etsy.com/listing/1899330105
 
 ![](Images/Overview.jpg)
 ![](Images/Assembly.jpg)

@@ -29,8 +29,6 @@
     (Qty 1) 24mm Clamping Thread - Belt Clamp
     (Qty 2) 24mm Nut - 5 Sided
 
-<!-- ### [Additional Documentation](3030%20Extrusion%20Base/README.md)  -->
-
 ## Bill Of Materials
 
 ### Default Actuator Hardware
@@ -77,6 +75,6 @@ H is a longer bearing block than C for greater stability. 12 indicates 12mm rail
 
 | Tensioner | Body | Belt Clamp |
 | ----- | ----- | ---- |
-| ![](_images/Cut%20View%20-%20Belt%20Routing%20Rear.png) | ![](_images/Cut%20View%20-%20Belt%20Routing%20Middle.png) | ![](https://github.com/KinkyMakers/OSSM-hardware/blob/master/Printed%20Parts/Actuator/_images/Cut%20View%20-%20Belt%20Routing%20Front.png) |
+| ![](_images/Cut%20View%20-%20Belt%20Routing%20Rear.png) | ![](_images/Cut%20View%20-%20Belt%20Routing%20Middle.png) | ![](_images/Cut%20View%20-%20Belt%20Routing%20Front.png) |
 
 (Click to enlarge)
