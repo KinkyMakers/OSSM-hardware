@@ -1,3 +1,4 @@
+# PitClamp Mini Reinforced 3030 Hinges
 ![](Images/Assembled%20Stainless.jpg)
 
 

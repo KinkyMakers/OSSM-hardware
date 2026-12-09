@@ -1,3 +1,4 @@
+# PitClamp Mini Reinforced Standard
 ![](Images/Assembled.jpg)
 
 ### Printing

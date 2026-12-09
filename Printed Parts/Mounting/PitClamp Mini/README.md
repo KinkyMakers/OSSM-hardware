@@ -30,7 +30,7 @@ Stress tested to 50 ft-lb without grip being compromised. (PLA 6 walls 10% infil
     Seam: Nearest (or your personal preference)
  - All parts are intended to print in the provided file default orientation. 
    - **Printing the Base components in other orientations will cause structural weakness**
- - If your printer is well calibrated and your material layer strength is optimal, the print-in-place Upper+Handle is recommended, found in the [/Non-Standard](Non-standard) folder.
+ - If your printer is well calibrated and your material layer strength is optimal, the print-in-place Upper+Handle is recommended, found in the [/Non-Standard](../Non-standard) folder.
 
 ### [Bill Of Materials](BOM.md)  
 
